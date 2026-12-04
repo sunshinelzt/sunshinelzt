@@ -23,7 +23,7 @@
       .sun-i { transform-box: fill-box; transform-origin: center; animation: rise 1s cubic-bezier(.34,1.4,.64,1) 1.2s backwards; }
       .sheet { animation: unroll 1.1s cubic-bezier(.16,1,.3,1) .1s backwards; }
       .marker { animation: climb 2.2s cubic-bezier(.16,1,.3,1) .9s backwards; }
-      .seal { animation: stamp .5s cubic-bezier(.5,0,.6,1.6) 1.7s backwards; }
+      .seal { transform-box: fill-box; transform-origin: center; animation: stamp .5s cubic-bezier(.5,0,.6,1.6) 1.7s backwards; }
       .fade { animation: fade .8s ease 1.4s backwards; }
       .mote { animation: drift 9s linear infinite; }
       .mote:nth-of-type(2n) { animation-duration: 12s; animation-delay: -4s; }
@@ -68,12 +68,14 @@
       </g>
       <text x="948" y="26" class="mono" font-size="11" letter-spacing="1.6" fill="#16190f">SUN</text>
       <text x="1156" y="60" class="ja" font-size="15" letter-spacing="5" fill="#16190f" fill-opacity=".55" writing-mode="vertical-rl">シーツー</text>
-      <!-- the Geass sigil, pressed into the paper like the seal on the site's contract -->
-      <g class="seal" transform="translate(1060 232) rotate(-8) scale(.42)" fill="#b3142c" fill-opacity=".88" style="mix-blend-mode:multiply">
+      <!-- the Geass sigil, pressed into the paper like the seal on the site's contract.
+           The stamp animation sits on an inner group: a CSS scale on the group that carries the
+           transform attribute would grow it around the picture's corner, not around the seal -->
+      <g transform="translate(1060 232) rotate(-8) scale(.42)" fill="#b3142c" fill-opacity=".88" style="mix-blend-mode:multiply"><g class="seal">
         <path d="M-55.5 -15.25 -53 -20 -25 -24.5 0 0 25 -24.5 53 -20 55.5 -15.25 0 38Z"/>
         <path d="M-199 -158 -168 -138.5 -137 -117.25 -67 -71.25 -23.75 -41 -17 -30.75 -18.5 -25 -27 -33.75 -37 -37 -67 -49.5 -87 -64 -107 -79 -137 -108.5 -168 -133Z"/>
         <path d="M199 -158 168 -138.5 137 -117.25 67 -71.25 23.75 -41 17 -30.75 18.5 -25 27 -33.75 37 -37 67 -49.5 87 -64 107 -79 137 -108.5 168 -133Z"/>
-      </g>
+      </g></g>
       <g class="marker"><circle cx="954" cy="110" r="6" fill="#b4cc62" stroke="#16190f" stroke-width="1.5"/></g>
     </g>
 
