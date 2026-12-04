@@ -1,0 +1,24 @@
+{
+  "sourceName": "YummyAnime",
+  "iconUrl": "https://ru.yummyani.me/apple-touch-icon.png",
+  "iconURL": "https://ru.yummyani.me/apple-touch-icon.png",
+  "author": {
+    "name": "sunshinelzt",
+    "icon": "https://github.com/sunshinelzt.png",
+    "url": "https://github.com/sunshinelzt"
+  },
+  "description": "YummyAnime: весь каталог аниме с русской озвучкой и субтитрами до 1080p (AniLibria CDN, CVH, Kodik, Alloha). Поиск на русском, английском и ромадзи с учётом сезонов, подборки по жанрам (!этти, !гарем, !18+ и другие), онгоинги, топ, расписание, поиск по mal:ID, shiki:ID и ссылкам.",
+  "version": "3.0.0",
+  "language": "Russian",
+  "streamType": "HLS",
+  "quality": "1080p",
+  "baseUrl": "https://ru.yummyani.me",
+  "searchBaseUrl": "https://api.yani.tv/anime?limit=40&q=%s",
+  "scriptUrl": "https://raw.githubusercontent.com/sunshinelzt/sunshinelzt/main/meow/yummyanime.js",
+  "scriptURL": "https://raw.githubusercontent.com/sunshinelzt/sunshinelzt/main/meow/yummyanime.js",
+  "type": "anime",
+  "asyncJS": true,
+  "streamAsyncJS": true,
+  "downloadSupport": true,
+  "softsub": false
+}
