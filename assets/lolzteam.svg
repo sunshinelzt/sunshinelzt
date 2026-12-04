@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" width="400" height="80" role="img" aria-label="Lolzteam lolz.team/sunshine">
+  <style>
+    .mono { font-family: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace; font-weight: 500; }
+    .sans { font-family: "Segoe UI Variable Display", "SF Pro Display", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  </style>
+  <rect x=".5" y=".5" width="399" height="79" rx="14" fill="#07080a" stroke="#ecebe2" stroke-opacity=".12"/>
+  <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#b4cc62"/>
+  <text x="24" y="45" class="mono" font-size="11" letter-spacing="1.2" fill="#8d948f">03</text>
+  <svg x="60" y="26" width="28" height="28" viewBox="2 4 60 56" fill="#ecebe2"><path class="lz-eye" fill-rule="evenodd" clip-rule="evenodd" d="M17.5371 51.8461C22.9532 56.246 29.21 58.7535 35.8828 58.7535C45.8058 58.7535 54.8137 53.1919 61.4984 44.1334C58.6759 40.3098 55.4406 37.1071 51.8933 34.6858L46.1979 37.529C47.422 39.4334 48.135 41.7002 48.135 44.1334C48.135 50.8924 42.6506 56.3708 35.8828 56.3708C30.6242 56.3708 26.141 53.0612 24.403 48.4146L17.5371 51.8431V51.8461ZM31.667 44.79C31.8036 45.6783 32.2196 46.5043 32.8643 47.149C33.6635 47.9482 34.7508 48.3968 35.8828 48.3938C38.2387 48.3938 40.1491 46.4864 40.1491 44.1334C40.1491 42.9777 39.6886 41.929 38.9399 41.1595L31.6699 44.79H31.667Z"/><path class="lz-saw" d="M19.0882 44.038L60.6014 24.082L51.4776 5.10352L46.7656 21.8746L41.103 10.0918L36.3881 26.8628L30.7254 15.08L26.0105 31.8511L20.3479 20.0682L15.633 36.8393L9.97035 25.0565L2.36768 52.0774L12.7452 47.0891L19.0882 44.0409V44.038Z"/></svg>
+  <text x="106" y="38" class="sans" font-size="20" font-weight="600" fill="#ecebe2">Lolzteam</text>
+  <text x="106" y="58" class="mono" font-size="12" letter-spacing=".4" fill="#8d948f">lolz.team/sunshine</text>
+  <path d="M362 46 374 34M366 34h8v8" fill="none" stroke="#b4cc62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

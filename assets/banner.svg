@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="t">
+  <title id="t">SUNSHINELZT — Software Engineer &amp; Vibe Coder</title>
+  <style>
+    .milk { fill: #ecebe2; }
+    .mono { font-family: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace; font-weight: 500; }
+    .sans { font-family: "Segoe UI Variable Display", "SF Pro Display", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .ja { font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif; }
+    .wm path { fill: none; stroke: #ecebe2; stroke-width: 9; stroke-linejoin: miter; stroke-miterlimit: 3; }
+    .wm .cut path { stroke-miterlimit: 12; }
+    .wm .lzt path { stroke: #b4cc62; }
+    @media (prefers-reduced-motion: no-preference) {
+      .wm path { stroke-dasharray: 1; animation: draw 1.3s cubic-bezier(.76,0,.24,1) backwards; }
+      .wm g:nth-of-type(2) path { animation-delay: .07s; }
+      .wm g:nth-of-type(3) path { animation-delay: .14s; }
+      .wm g:nth-of-type(4) path { animation-delay: .21s; }
+      .wm g:nth-of-type(5) path { animation-delay: .28s; }
+      .wm g:nth-of-type(6) path { animation-delay: .35s; }
+      .wm g:nth-of-type(7) path { animation-delay: .42s; }
+      .wm g:nth-of-type(8) path { animation-delay: .49s; }
+      .wm g:nth-of-type(9) path { animation-delay: .56s; }
+      .wm g:nth-of-type(10) path { animation-delay: .63s; }
+      .wm g:nth-of-type(11) path { animation-delay: .70s; }
+      .sun-i { transform-box: fill-box; transform-origin: center; animation: rise 1s cubic-bezier(.34,1.4,.64,1) 1.2s backwards; }
+      .sheet { animation: unroll 1.1s cubic-bezier(.16,1,.3,1) .1s backwards; }
+      .marker { animation: climb 2.2s cubic-bezier(.16,1,.3,1) .9s backwards; }
+      .seal { animation: stamp .5s cubic-bezier(.5,0,.6,1.6) 1.7s backwards; }
+      .fade { animation: fade .8s ease 1.4s backwards; }
+      .mote { animation: drift 9s linear infinite; }
+      .mote:nth-of-type(2n) { animation-duration: 12s; animation-delay: -4s; }
+      .mote:nth-of-type(3n) { animation-duration: 15s; animation-delay: -9s; }
+    }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes rise { from { transform: translateY(24px) scale(0); } }
+    @keyframes unroll { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+    @keyframes climb { from { transform: translateY(190px); } }
+    @keyframes stamp { from { opacity: 0; scale: 1.6; } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes drift { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .55; } 85% { opacity: .55; } 100% { transform: translateY(-140px); opacity: 0; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ecebe2" stroke-opacity=".06"/>
+    </pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .7 0"/>
+    </filter>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b4cc62" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#b4cc62" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1280" height="420" rx="18"/></clipPath>
+    <clipPath id="wm-cap" clipPathUnits="userSpaceOnUse"><rect x="-20" y="3" width="104" height="94"/></clipPath>
+    <clipPath id="wm-side" clipPathUnits="userSpaceOnUse"><rect x="1.5" y="-20" width="61" height="140"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="420" fill="#07080a"/>
+    <rect width="1280" height="420" fill="url(#grid)"/>
+
+    <!-- the hanging sheet with the sun ruler, as on the site -->
+    <g class="sheet">
+      <rect x="930" y="0" width="250" height="318" fill="#e6e4d8"/>
+      <rect x="930" y="0" width="250" height="318" fill="url(#glow)"/>
+      <g stroke="#16190f" stroke-opacity=".5">
+        <path d="M954 40v250" stroke-dasharray="1 7"/>
+        <path d="M948 40v250" stroke-dasharray="1 39" stroke-width="1"/>
+      </g>
+      <text x="948" y="26" class="mono" font-size="11" letter-spacing="1.6" fill="#16190f">SUN</text>
+      <text x="1156" y="60" class="ja" font-size="15" letter-spacing="5" fill="#16190f" fill-opacity=".55" writing-mode="vertical-rl">シーツー</text>
+      <!-- the Geass sigil, pressed into the paper like the seal on the site's contract -->
+      <g class="seal" transform="translate(1060 232) rotate(-8) scale(.42)" fill="#b3142c" fill-opacity=".88" style="mix-blend-mode:multiply">
+        <path d="M-55.5 -15.25 -53 -20 -25 -24.5 0 0 25 -24.5 53 -20 55.5 -15.25 0 38Z"/>
+        <path d="M-199 -158 -168 -138.5 -137 -117.25 -67 -71.25 -23.75 -41 -17 -30.75 -18.5 -25 -27 -33.75 -37 -37 -67 -49.5 -87 -64 -107 -79 -137 -108.5 -168 -133Z"/>
+        <path d="M199 -158 168 -138.5 137 -117.25 67 -71.25 23.75 -41 17 -30.75 18.5 -25 27 -33.75 37 -37 67 -49.5 87 -64 107 -79 137 -108.5 168 -133Z"/>
+      </g>
+      <g class="marker"><circle cx="954" cy="110" r="6" fill="#b4cc62" stroke="#16190f" stroke-width="1.5"/></g>
+    </g>
+
+    <!-- motes -->
+    <g fill="#ecebe2">
+      <circle class="mote" cx="880" cy="300" r="1.4"/>
+      <circle class="mote" cx="1210" cy="360" r="1.1"/>
+      <circle class="mote" cx="640" cy="250" r="1.2"/>
+      <circle class="mote" cx="760" cy="330" r="1"/>
+      <circle class="mote" cx="1010" cy="390" r="1.3"/>
+      <circle class="mote" cx="520" cy="190" r="1"/>
+      <circle class="mote" cx="1120" cy="400" r="1.2"/>
+      <circle class="mote" cx="400" cy="230" r="1.1"/>
+    </g>
+
+    <!-- top bar: the S-and-sun mark and the names -->
+    <g transform="translate(56 38) scale(.69)">
+      <path d="M35 16H22c-6 0-8 2-8 8v1c0 6 2 8 8 8h16c6 0 8 2 8 8v1c0 6-2 8-8 8H14" fill="none" stroke="#ecebe2" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="45" cy="16" r="6.5" fill="#b4cc62"/>
+    </g>
+    <text x="114" y="66" class="mono milk" font-size="13" font-weight="600" letter-spacing="2.4">САНШАЙН</text>
+
+    <g class="fade">
+      <text x="56" y="116" class="mono" font-size="11" letter-spacing="2" fill="#8d948f">NAME</text>
+      <path d="M56 128h300" stroke="#ecebe2" stroke-opacity=".16"/>
+      <text x="56" y="155" class="mono" font-size="11" fill="#8d948f">i</text>
+      <text x="96" y="156" class="sans milk" font-size="19" font-weight="500">саншайн</text>
+      <path d="M56 168h300" stroke="#ecebe2" stroke-opacity=".08"/>
+      <text x="56" y="194" class="mono" font-size="11" fill="#8d948f">ii</text>
+      <text x="96" y="195" class="sans milk" font-size="19" font-weight="500">sunshinelzt</text>
+      <path d="M56 207h300" stroke="#ecebe2" stroke-opacity=".08"/>
+      <text x="56" y="233" class="mono" font-size="11" fill="#8d948f">iii</text>
+      <text x="96" y="234" class="ja milk" font-size="18" font-weight="500">サンシャイン</text>
+
+      <path d="M56 270h34" stroke="#b4cc62" stroke-width="2"/>
+      <text x="102" y="275" class="mono milk" font-size="13" font-weight="600" letter-spacing="2.6">SOFTWARE ENGINEER &amp; VIBE CODER</text>
+    </g>
+
+    <!-- SUNSHINELZT: the site's hand-drawn wordmark, same paths -->
+    <g class="wm" transform="translate(56 294) scale(.96)">
+      <g><path pathLength="1" d="M58 8H20C6 8 6 8 6 22v14c0 14 0 14 14 14h24c14 0 14 0 14 14v14c0 14 0 14-14 14H5"/></g>
+      <g transform="translate(80 0)"><path pathLength="1" d="M6 3v75c0 14 0 14 14 14h24c14 0 14 0 14-14V3"/></g>
+      <g class="cut" transform="translate(160 0)" clip-path="url(#wm-cap)"><path pathLength="1" d="M6 97V3L58 97V3"/></g>
+      <g transform="translate(240 0)"><path pathLength="1" d="M58 8H20C6 8 6 8 6 22v14c0 14 0 14 14 14h24c14 0 14 0 14 14v14c0 14 0 14-14 14H5"/></g>
+      <g transform="translate(320 0)"><path pathLength="1" d="M6 3v94"/><path pathLength="1" d="M58 3v94"/><path pathLength="1" d="M6 50h52"/></g>
+      <g transform="translate(400 0)"><path pathLength="1" d="M6 36v61"/></g>
+      <g class="cut" transform="translate(428 0)" clip-path="url(#wm-cap)"><path pathLength="1" d="M6 97V3L58 97V3"/></g>
+      <g transform="translate(508 0)"><path pathLength="1" d="M58 8H6v84h52"/><path pathLength="1" d="M6 50h40"/></g>
+      <g class="lzt" transform="translate(588 0)"><path pathLength="1" d="M6 3v89h52"/></g>
+      <g class="lzt cut" transform="translate(668 0)" clip-path="url(#wm-side)"><path pathLength="1" d="M6 8h52L6 92h52"/></g>
+      <g class="lzt" transform="translate(748 0)"><path pathLength="1" d="M2 8h60"/><path pathLength="1" d="M32 8v89"/></g>
+      <circle class="sun-i" cx="406" cy="13" r="8" fill="#b4cc62"/>
+    </g>
+
+    <text x="1224" y="392" class="mono fade" font-size="12" letter-spacing="1.6" fill="#8d948f" text-anchor="end">sunshinelzt.online</text>
+
+    <rect width="1280" height="420" filter="url(#grain)" opacity=".07"/>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="419" rx="17.5" fill="none" stroke="#ecebe2" stroke-opacity=".08"/>
+</svg>

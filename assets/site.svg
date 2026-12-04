@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" width="400" height="80" role="img" aria-label="Website sunshinelzt.online">
+  <style>
+    .mono { font-family: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace; font-weight: 500; }
+    .sans { font-family: "Segoe UI Variable Display", "SF Pro Display", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  </style>
+  <rect x=".5" y=".5" width="399" height="79" rx="14" fill="#07080a" stroke="#ecebe2" stroke-opacity=".12"/>
+  <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#b4cc62"/>
+  <text x="24" y="45" class="mono" font-size="11" letter-spacing="1.2" fill="#8d948f">04</text>
+  <svg x="58" y="24" width="32" height="32" viewBox="0 0 64 64"><path d="M35 16H22c-6 0-8 2-8 8v1c0 6 2 8 8 8h16c6 0 8 2 8 8v1c0 6-2 8-8 8H14" fill="none" stroke="#ecebe2" stroke-width="6" stroke-linejoin="round"/><circle cx="45" cy="16" r="6.5" fill="#b4cc62"/></svg>
+  <text x="106" y="38" class="sans" font-size="20" font-weight="600" fill="#ecebe2">Website</text>
+  <text x="106" y="58" class="mono" font-size="12" letter-spacing=".4" fill="#8d948f">sunshinelzt.online</text>
+  <path d="M362 46 374 34M366 34h8v8" fill="none" stroke="#b4cc62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

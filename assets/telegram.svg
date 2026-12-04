@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" width="400" height="80" role="img" aria-label="Telegram @sunshinelzt">
+  <style>
+    .mono { font-family: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace; font-weight: 500; }
+    .sans { font-family: "Segoe UI Variable Display", "SF Pro Display", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  </style>
+  <rect x=".5" y=".5" width="399" height="79" rx="14" fill="#07080a" stroke="#ecebe2" stroke-opacity=".12"/>
+  <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#b4cc62"/>
+  <text x="24" y="45" class="mono" font-size="11" letter-spacing="1.2" fill="#8d948f">01</text>
+  <svg x="60" y="26" width="28" height="28" viewBox="0 0 24 24" fill="#ecebe2"><path fill-rule="evenodd" d="M22.05 2.35c-.3-.25-.75-.3-1.2-.15L1.6 9.6c-.95.35-.95 1.1-.15 1.4l4.85 1.55 1.85 5.75c.2.6.55.75 1.05.3l2.7-2.45 5.05 3.75c.9.5 1.55.25 1.8-.85L22.4 3.6c.15-.6 0-1.05-.35-1.25ZM8.45 13.35l9.9-6.25c.45-.3.85-.1.5.2l-8.3 7.6-.35 3.2Z"/></svg>
+  <text x="106" y="38" class="sans" font-size="20" font-weight="600" fill="#ecebe2">Telegram</text>
+  <text x="106" y="58" class="mono" font-size="12" letter-spacing=".4" fill="#8d948f">@sunshinelzt</text>
+  <path d="M362 46 374 34M366 34h8v8" fill="none" stroke="#b4cc62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
